@@ -16,6 +16,13 @@ const projects = [
   tech: ["Tethered Power System", "Ardupilot", "Long-Endurance Flight", "Ground Station", "Stabilisation"],
 },
 {
+  title: "Agricultural Drone Development",
+  category: "UAV / Agriculture",
+  icon: "🌾",
+  description: "Agricultural spraying drone development. Worked across the full build: frame assembly and wiring, flight tuning, spray-system integration, and testing and flying in the field.",
+  tech: ["Agri Drone", "Spray System Integration", "Wiring & Assembly", "PID Tuning", "Field Testing"],
+},
+{
   title: "Smart Renewable Energy Management System",
   category: "IoT / Research",
   icon: "⚡",
