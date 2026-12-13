@@ -2,8 +2,8 @@
 
 const resumes = [
   {
-    label: "UAV",
-    file: "/Prathmesh Resume UAV.pdf", // 👈 change to your real file name
+    label: "UAV & Defence",
+    file: "/Prathmesh Patil Resume UAV.pdf", // 👈 change to your real file name
     icon: "🚀",
     accent:
       "border-blue-400/50 shadow-[0_0_40px_rgba(59,130,246,0.35)] from-blue-500/20",
@@ -11,7 +11,7 @@ const resumes = [
   },
   {
     label: "Electronics",
-    file: "/Prathmesh Resume Electronics.pdf", // 👈 change to your real file name
+    file: "/Prathmesh Patil Resume Embedded.pdf", // 👈 change to your real file name
     icon: "📄",
     accent:
       "border-emerald-400/50 shadow-[0_0_40px_rgba(16,185,129,0.35)] from-emerald-500/20",
