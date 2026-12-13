@@ -20,7 +20,7 @@ export default function Contact() {
 
           {/* EMAIL */}
           <a
-            href="mailto:your-email@gmail.com"
+            href="mailto:prathmeshpatil110804@gmail.com"
             className="rounded-3xl bg-gradient-to-br from-purple-700/30 to-blue-900/20 p-8 shadow-lg backdrop-blur-xl border border-white/10 hover:scale-[1.03] transition"
           >
             <div className="flex flex-col items-center text-center text-white">
