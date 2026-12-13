@@ -17,7 +17,7 @@ type Job = {
 const jobs: Job[] = [
   {
     company: "Pinaak Aerial Systems",
-    roles: [{ title: "UAV Systems Engineer", dates: "Nov 2026 – Present" }],
+    roles: [{ title: "UAV Systems Engineer", dates: "Nov 2026 - Present" }],
     description:
       "Build, tune, integrate and flight-test VTOL, multirotor and fixed-wing UAVs for defence and survey applications, including flight-controller firmware work.",
     accent: {
@@ -29,8 +29,8 @@ const jobs: Job[] = [
   {
     company: "Droneacharya Aerial Innovations Ltd.",
     roles: [
-      { title: "R&D Engineer", dates: "Jun 2026 – Nov 2026" },
-      { title: "UAV Systems Intern", dates: "Jan 2026 – Jun 2026" },
+      { title: "R&D Engineer", dates: "Jun 2026 - Nov 2026" },
+      { title: "UAV Systems Intern", dates: "Jan 2026 - Jun 2026" },
     ],
     description:
       "Built and deployed 7\", 10\" and 15\" multi-role defence UAV platforms, including a 5 kg heavy-lift variant with ~30 min endurance. Developed a tethered drone for ~12 hrs of continuous flight, built and field-tested an agricultural spraying drone, and designed 3D-printed custom components.",
@@ -42,7 +42,7 @@ const jobs: Job[] = [
   },
   {
     company: "Nasan Medical Electronics Pvt. Ltd.",
-    roles: [{ title: "R&D Intern", dates: "Jan 2025 – Jul 2025" }],
+    roles: [{ title: "R&D Intern", dates: "Jan 2025 - Jul 2025" }],
     description:
       "Developed embedded and IoT prototypes, performed hardware debugging, built secure communication modules, and contributed to real-world electronics testing and validation for medical device applications.",
     accent: {
@@ -52,8 +52,8 @@ const jobs: Job[] = [
     },
   },
   {
-    company: "Team Vajra – RC Drone Club",
-    roles: [{ title: "Team Captain", dates: "Nov 2022 – Jan 2026" }],
+    company: "Team Vajra - RC Drone Club",
+    roles: [{ title: "Team Captain", dates: "Nov 2022 - Jan 2026" }],
     description:
       "Led the team in building, tuning and testing high-performance UAVs, covering system integration, autonomous mission development and real-world flight testing for college competitions and R&D projects.",
     accent: {

@@ -89,7 +89,7 @@ const projects = [
     category: "Tooling / Firmware",
     icon: "🧰",
     description:
-      "Raspberry Pi–based UART flashing system to update STM32F401CCU6 firmware without external programmers, enabling faster development and automated deployment.",
+      "Raspberry Pi-based UART flashing system to update STM32F401CCU6 firmware without external programmers, enabling faster development and automated deployment.",
     tech: [
       "Raspberry Pi",
       "STM32F401CCU6",
